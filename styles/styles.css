@@ -1,0 +1,111 @@
+body{
+    background-color: rgb(48, 46, 46);
+}
+.title {
+    color: tomato;
+    font-size: 50px;
+}
+.header {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.ul-list {
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    list-style: none;
+}
+.ul-list li {
+  color: tomato;
+}
+.btn {
+    padding: 10px 20px;
+    border: 2px solid tomato;
+    background-color: black;
+    border-radius: 5px;
+    
+}
+.btn a {
+    color: white;
+    text-decoration: none;
+}
+.btn:hover {
+    background-color: tomato;
+    color: black;
+}
+.section {
+    margin-left: 130px;
+    margin-right: 130px;
+    margin-top: 30px;
+}
+.first-title {
+    color: white;
+}
+.parent-div {
+    display: flex;
+    /* gap: 50px; */
+    justify-content: space-between;
+    align-items: center;
+    width: 100vw;
+}
+footer {
+    margin-top: 80px;
+    background-color: black;
+    display: flex; 
+      /* justify-content: space-between;
+      align-items: center; */
+
+}
+.footer-div {
+      display: flex; 
+      /* justify-content: space-between; */
+      align-items: center;
+      gap: 100px;
+      padding: 50px;
+}
+/* .child-div {
+    text-align: center;
+} */
+
+.child-div ul {
+    list-style: none;
+}
+.child-div h1 {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    color: tomato;
+}
+.img {
+    border-radius: 100%;
+}
+
+.img-box {
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* responsive area  */
+@media screen and (min-width:768px) and (max-width:992px) {
+    .header nav ul {
+        flex-direction: column;
+        text-decoration: underline;
+    }
+    .section {
+        flex-direction: column;
+    }
+    footer {
+        flex-direction: column;
+    }
+
+}
